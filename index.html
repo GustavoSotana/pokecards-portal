@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PokéCards TCG — Portal Elemental</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/temas.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Logo PokéCards TCG" onerror="this.style.display='none'">
+        <span>PokéCards <strong>TCG</strong></span>
+      </a>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="index.html" class="ativo">Início</a></li>
+          <li><a href="pages/fogo.html">Fogo</a></li>
+          <li><a href="pages/agua.html">Água</a></li>
+          <li><a href="pages/terra.html">Terra</a></li>
+          <li><a href="pages/planta.html">Planta</a></li>
+          <li><a href="equipe.html">Equipe</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <h1>Explore o Universo Elemental PokéCards TCG</h1>
+      <p>Portal interativo de cartas colecionáveis gerado em tempo real a partir de dados oficiais da PokéAPI.</p>
+      <div class="atalhos-elementos">
+        <a href="pages/fogo.html" class="btn-elemento btn-fire">🔥 Deck Fogo</a>
+        <a href="pages/agua.html" class="btn-elemento btn-water">💧 Deck Água</a>
+        <a href="pages/terra.html" class="btn-elemento btn-ground">⛰️ Deck Terra</a>
+        <a href="pages/planta.html" class="btn-elemento btn-grass">🌿 Deck Planta</a>
+      </div>
+    </section>
+    <section class="info-grid">
+      <article class="info-card">
+        <h2>🌐 Integração PokéAPI REST</h2>
+        <p>Consumo assíncrono de endpoints públicos em formato JSON aberto, com CORS liberado e sem necessidade de chaves.</p>
+      </article>
+      <article class="info-card">
+        <h2>⚡ Performance com Promise.all</h2>
+        <p>Requisições paralelas para carregar simultaneamente atributos, sprites em alta definição, tipos e HP.</p>
+      </article>
+      <article class="info-card">
+        <h2>📐 Engenharia & Metodologia Ágil</h2>
+        <p>Desenvolvido com HTML5 semântico, CSS Grid responsivo e fluxo colaborativo via Branches e Pull Requests no GitHub.</p>
+      </article>
+    </section>
+  </main>
+  <footer class="rodape">
+    <p>Projeto Integrador — Curso Técnico em Desenvolvimento de Sistemas | Dados fornecidos por PokéAPI</p>
+  </footer>
+</body>
+</html>

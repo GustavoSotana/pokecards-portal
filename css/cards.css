@@ -1,0 +1,12 @@
+﻿.tcg-card { background: linear-gradient(145deg, #ffffff, #f8fafc); border: 10px solid var(--cor-borda, #facc15); border-radius: 18px; padding: 1rem; box-shadow: 0 10px 20px rgba(0,0,0,0.15); display: flex; flex-direction: column; gap: 0.8rem; transition: transform 0.25s ease; }
+.tcg-card:hover { transform: translateY(-6px); }
+.card-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--cor-principal, #cbd5e1); padding-bottom: 0.4rem; }
+.card-header h3 { font-size: 1.1rem; color: #0f172a; }
+.card-hp { font-weight: 800; color: #dc2626; font-size: 0.95rem; }
+.card-img { background: radial-gradient(circle, #ffffff 30%, var(--cor-fundo-img, #e2e8f0) 100%); border: 3px solid #cbd5e1; border-radius: 10px; height: 200px; display: flex; align-items: center; justify-content: center; padding: 0.5rem; }
+.card-img img { max-height: 180px; max-width: 100%; object-fit: contain; }
+.card-types { display: flex; justify-content: center; gap: 0.5rem; }
+.badge { padding: 0.25rem 0.8rem; border-radius: 999px; color: #fff; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; background-color: #64748b; }
+.card-info { background-color: #f1f5f9; border-radius: 6px; padding: 0.45rem; text-align: center; font-size: 0.88rem; color: #334155; }
+.hp-bar-container { background: #e2e8f0; border-radius: 999px; height: 10px; overflow: hidden; }
+.hp-bar-fill { height: 100%; background: linear-gradient(90deg, #22c55e, #16a34a); border-radius: 999px; }

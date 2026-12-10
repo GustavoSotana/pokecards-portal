@@ -1,0 +1,22 @@
+﻿.tema-fire { --cor-principal: #ef4444; --cor-borda: #fca5a5; --cor-fundo-img: #fee2e2; }
+.tema-water { --cor-principal: #3b82f6; --cor-borda: #93c5fd; --cor-fundo-img: #dbeafe; }
+.tema-ground { --cor-principal: #b45309; --cor-borda: #fcd34d; --cor-fundo-img: #fef3c7; }
+.tema-grass { --cor-principal: #16a34a; --cor-borda: #86efac; --cor-fundo-img: #dcfce7; }
+.fire, .btn-fire { background-color: #ef4444; }
+.water, .btn-water { background-color: #3b82f6; }
+.ground, .btn-ground { background-color: #b45309; }
+.rock { background-color: #78716c; }
+.grass, .btn-grass { background-color: #16a34a; }
+.poison { background-color: #9333ea; }
+.flying { background-color: #0ea5e9; }
+.bug { background-color: #65a30d; }
+.normal { background-color: #64748b; }
+.electric { background-color: #eab308; color: #0f172a; }
+.psychic { background-color: #ec4899; }
+.fighting { background-color: #c2410c; }
+.steel { background-color: #475569; }
+.fairy { background-color: #f472b6; }
+.dragon { background-color: #4f46e5; }
+.ghost { background-color: #581c87; }
+.ice { background-color: #06b6d4; }
+.dark { background-color: #1e293b; }
